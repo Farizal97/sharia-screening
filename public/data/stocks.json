@@ -1,0 +1,12 @@
+[
+    {"ticker": "TLKM", "name": "Telkom Indonesia", "price": 3850, "change": 1.2},
+    {"ticker": "ASII", "name": "Astra International", "price": 5125, "change": -0.5},
+    {"ticker": "ICBP", "name": "Indofood CBP", "price": 11450, "change": 2.1},
+    {"ticker": "BRIS", "name": "Bank Syariah Indonesia", "price": 2400, "change": 4.5},
+    {"ticker": "UNVR", "name": "Unilever Indonesia", "price": 2700, "change": -1.2},
+    {"ticker": "ADRO", "name": "Adaro Energy", "price": 2850, "change": 0.0},
+    {"ticker": "KLBF", "name": "Kalbe Farma", "price": 1480, "change": -2.3},
+    {"ticker": "SMGR", "name": "Semen Indonesia", "price": 5900, "change": 0.8},
+    {"ticker": "MDKA", "name": "Merdeka Copper Gold", "price": 2350, "change": 1.5},
+    {"ticker": "ANTM", "name": "Aneka Tambang", "price": 1650, "change": -0.4}
+]
